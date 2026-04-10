@@ -1,1 +1,1 @@
-# Live-Digit-reconition-Model
+# Digit-recognition-Model
